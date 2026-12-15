@@ -35,7 +35,7 @@ I work as an Operations Analyst (Data, BI & Automation) at Thiqah Al Oula, and I
 | [Walmart Sales Analysis](https://github.com/7aone00/Walmart-Sales-Analysis-Power-BI-Project) | Star-schema model, DAX measures and sales dashboards | Power BI, DAX |
 | [University Library DB](https://github.com/7aone00/University-Library-Management-System) | Library database with automated fine calculation and borrowing analytics | SQL Server |
 | [UCL Data Analysis](https://github.com/7aone00/ucl_data_analysis) | Champions League match data cleaned and turned into team metrics | Python, Pandas |
-| [Coffee Sales Dashboard](https://github.com/7aone00/Coffee-Sales-Analytics-Dashboard) | Sales, loyalty and customer behavior dashboard | Excel |
+| [Coffee Sales Dashboard](https://github.com/7aone00/Coffee-Sales-Analytics-Dashboard) | Sales, loyalty and customer behavior dashboard | Excel | power bi | sql
 
 ## Tools
 
