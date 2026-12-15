@@ -22,7 +22,7 @@ I work as an Operations Analyst (Data, BI & Automation) at Thiqah Al Oula, and I
 | [Voice Report Bot](https://github.com/7aone00/voice-report-bot) | Turns Saudi-dialect voice notes into structured daily field reports, with review before they reach the manager | n8n, Gemini, Supabase, Telegram |
 | [RAG Multi-Agent Front Desk](https://github.com/7aone00/n8n-rag-multi-agent-front-desk.) | Customer-service bot where a front-desk agent routes each question to a specialist agent with its own vector store | n8n, RAG, AI Agents, Telegram |
 | [Enterprise AI Operations Hub](https://github.com/7aone00/Enterprise-AI-Operations-Hub) | AI-powered operations automation across Gmail, WhatsApp and Google Workspace | n8n, AI Agents |
-| [Job Market Analyzer](https://github.com/7aone00/job-market-analyzer) | Scrapes real job postings and extracts the most in-demand data skills | Python, Playwright |
+| [Job Market Analyzer](https://github.com/7aone00/job-market-analyzer) | Pulls real remote job postings from an API and counts the most in-demand data skills | Python, Requests, Pandas |
 | [Excel Sales Automation Tool](https://github.com/7aone00/Excel-Sales-Automation-Tool) | Turns raw sales data into a full Excel report with pivots and charts in one click | Python, OpenPyXL |
 
 ### 📊 Data Analysis & BI
@@ -34,13 +34,12 @@ I work as an Operations Analyst (Data, BI & Automation) at Thiqah Al Oula, and I
 | [Toman Bike Share](https://github.com/7aone00/toman-bike-share-sql-powerbi-analysis) | Bike-share revenue and demand analysis | SQL, Power BI |
 | [Walmart Sales Analysis](https://github.com/7aone00/Walmart-Sales-Analysis-Power-BI-Project) | Star-schema model, DAX measures and sales dashboards | Power BI, DAX |
 | [University Library DB](https://github.com/7aone00/University-Library-Management-System) | Library database with automated fine calculation and borrowing analytics | SQL Server |
-| [UCL Data Analysis](https://github.com/7aone00/ucl_data_analysis) | Champions League match data cleaned and turned into team metrics | Python, Pandas |
 | [Coffee Sales Dashboard](https://github.com/7aone00/Coffee-Sales-Analytics-Dashboard) | Sales, loyalty and customer behavior dashboard | Excel | power bi | sql
 
 ## Tools
 
-**Data & BI:** SQL Server · Excel · Power Query · Power BI · DAX · Python (Pandas) · Statistics
-**Automation & AI:** n8n · Power Automate · AI Agents · RAG · Gemini · Supabase · REST APIs · Playwright · OpenPyXL · Telegram bots
+**Data & BI:** SQL Server · Excel · Power Query · Power BI · DAX · Python (Pandas) · Statistics  
+**Automation & AI:** n8n · Power Automate · AI Agents · RAG · Gemini · Supabase · REST APIs · Playwright · OpenPyXL · Telegram bots  
 **Other:** Power Apps · Dataverse · Git/GitHub · HTML · JavaScript
 
 ## Certifications
